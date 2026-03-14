@@ -1,0 +1,12 @@
+BloomBalance Chrome Test
+
+1. Unzip the folder.
+2. Open index.html in Google Chrome.
+3. The app will run locally in your browser.
+4. No install, accounts, or coding tools are needed.
+
+Notes:
+- This is a browser demo version for quick testing.
+- Payments are mocked.
+- Data saves in your browser using localStorage.
+- Best viewed in Chrome with mobile device toolbar on if you want a phone-like preview.
